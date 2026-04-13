@@ -198,4 +198,4 @@ mvn exec:java -Dexec.mainClass="com.universidad.antipatrones.Main"
 
 ## Salida de ejecución
 
-![Captura de ejecución](docs/captura-ejecucion.png)
+![Captura de ejecución](docs/Captura-ejecución.png)
