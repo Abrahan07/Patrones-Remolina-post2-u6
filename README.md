@@ -24,12 +24,12 @@ spaghetti-lab/
         └── java/
             └── com/universidad/antipatrones/
                 ├── Pedido.java
-                ├── ProcesadorPedidos.java       ← Spaghetti Code (commit 1, eliminado en commit 3)
-                ├── EstrategiaDescuento.java     ← Interfaz Strategy
+                ├── ProcesadorPedidos.java       
+                ├── EstrategiaDescuento.java    
                 ├── DescuentoVIP.java
                 ├── DescuentoPremium.java
                 ├── DescuentoEstandar.java
-                ├── ComandoPedido.java           ← Interfaz Command
+                ├── ComandoPedido.java          
                 ├── ComandoProcesarPedido.java
                 ├── SelectorEstrategia.java
                 └── Main.java
